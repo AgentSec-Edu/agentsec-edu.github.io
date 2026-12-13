@@ -1,0 +1,109 @@
+/* AgentSec homepage styles
+   Fonts are loaded via Google Fonts <link> in index.html:
+   Open Sans (400,500,600,700,800) + IBM Plex Mono (400,500) */
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  background: #F5F7FA;
+  font-family: 'Open Sans', system-ui, sans-serif;
+  color: #111827;
+  line-height: 1.55;
+  font-size: 16px;
+}
+
+a {
+  color: #B45309;
+}
+
+a:hover {
+  color: #92400E;
+}
+
+/* Comparison table */
+.t {
+  border-collapse: separate;
+  border-spacing: 0;
+  overflow: clip;
+}
+
+.t tbody tr:last-child td,
+.t tbody tr:last-child th {
+  border-bottom: none;
+}
+
+/* Hero terminal typing animation */
+.sh-ty {
+  display: inline-block;
+  overflow: hidden;
+  white-space: nowrap;
+  vertical-align: top;
+}
+
+.sh-c {
+  display: inline-block;
+  width: 8px;
+  height: 1.1em;
+  background: #E2E8F0;
+  vertical-align: text-bottom;
+  margin-left: 1px;
+}
+
+.sh-a1 { animation: sh-a1 16s infinite; }
+@keyframes sh-a1 { 0%, 95% { opacity: 1; } 100% { opacity: 0; } }
+
+.sh-t1 { width: 26ch; animation: sh-t1 16s steps(26, end) infinite; }
+@keyframes sh-t1 { 0%, 3% { width: 0; } 12%, 100% { width: 26ch; } }
+
+.sh-t2 { width: 32ch; animation: sh-t2 16s steps(32, end) infinite; }
+@keyframes sh-t2 { 0%, 17% { width: 0; } 28%, 100% { width: 32ch; } }
+
+.sh-c1 { visibility: hidden; animation: sh-c1 16s step-end infinite, sh-blink 1s step-end infinite; }
+@keyframes sh-c1 { 0% { visibility: visible; } 14%, 100% { visibility: hidden; } }
+
+.sh-c2 { visibility: hidden; animation: sh-c2 16s step-end infinite, sh-blink 1s step-end infinite; }
+@keyframes sh-c2 { 0% { visibility: hidden; } 15% { visibility: visible; } 30%, 100% { visibility: hidden; } }
+
+.sh-blink { animation: sh-blink 1s step-end infinite; }
+@keyframes sh-blink { 0% { opacity: 1; } 50% { opacity: 0; } }
+
+.sh-a2 { animation: sh-a2 16s ease-out infinite; }
+@keyframes sh-a2 { 0%, 15% { opacity: 0; transform: translateY(4px); } 16%, 95% { opacity: 1; transform: none; } 100% { opacity: 0; } }
+
+.sh-a3 { animation: sh-a3 16s ease-out infinite; }
+@keyframes sh-a3 { 0%, 33% { opacity: 0; transform: translateY(4px); } 35%, 95% { opacity: 1; transform: none; } 100% { opacity: 0; } }
+
+.sh-a4 { animation: sh-a4 16s ease-out infinite; }
+@keyframes sh-a4 { 0%, 38% { opacity: 0; transform: translateY(4px); } 40%, 95% { opacity: 1; transform: none; } 100% { opacity: 0; } }
+
+.sh-a5 { animation: sh-a5 16s ease-out infinite; }
+@keyframes sh-a5 { 0%, 43% { opacity: 0; transform: translateY(4px); } 45%, 95% { opacity: 1; transform: none; } 100% { opacity: 0; } }
+
+.sh-a6 { animation: sh-a6 16s ease-out infinite; }
+@keyframes sh-a6 { 0%, 48% { opacity: 0; transform: translateY(4px); } 50%, 95% { opacity: 1; transform: none; } 100% { opacity: 0; } }
+
+.sh-a7 { animation: sh-a7 16s ease-out infinite; }
+@keyframes sh-a7 { 0%, 54% { opacity: 0; transform: translateY(4px); } 56%, 95% { opacity: 1; transform: none; } 100% { opacity: 0; } }
+
+.sh-a8 { animation: sh-a8 16s ease-out infinite; }
+@keyframes sh-a8 { 0%, 59% { opacity: 0; transform: translateY(4px); } 61%, 95% { opacity: 1; transform: none; } 100% { opacity: 0; } }
+
+.sh-a9 { animation: sh-a9 16s ease-out infinite; }
+@keyframes sh-a9 { 0%, 66% { opacity: 0; transform: translateY(4px); } 68%, 95% { opacity: 1; transform: none; } 100% { opacity: 0; } }
+
+.sh-a10 { animation: sh-a10 16s ease-out infinite; }
+@keyframes sh-a10 { 0%, 72% { opacity: 0; transform: translateY(4px); } 74%, 95% { opacity: 1; transform: none; } 100% { opacity: 0; } }
+
+@media (prefers-reduced-motion: reduce) {
+  [class*="sh-"] {
+    animation: none !important;
+  }
+
+  .sh-c1,
+  .sh-c2 {
+    display: none;
+  }
+}
